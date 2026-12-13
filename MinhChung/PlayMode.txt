@@ -1,0 +1,27 @@
+Started 1920x1080
+MenuKeyboard PASS 
+VillageGate PASS 
+TC11 PASS 
+TC07 PASS 
+TC01 PASS W (0.00, 0.70) Walk1=True A (-0.70, 0.00) Walk2=True S (0.00, -0.70) Walk0=True D (0.70, 0.00) Walk3=True 
+TC02 PASS straight=5.000 diagonal=5.000 vector=(3.54, 3.54)
+TC03 PASS wall edge x=1.00 player x=0.675 contact=True
+TC04 PASS Space, two colliders, HP 3->2, hits=1 swing=True
+TC05 PASS held Space, rejected at ~0.30s=True, hit times 0.085s and 0.538s
+TC06 PASS HP 5->4->3, damage blocked at 0 and 0.45s, retry at 0.87s=True
+TC09 PASS Chase at 1.13 units, return=True, Patrol at 0.29 units
+Audio PASS music=37 - Dark Forest (UnityEngine.AudioClip) playing=True mute=True restored=0.15 effects=True
+TC12 PASS 
+Heal PASS 
+TC08 PASS 
+TC18 PASS 
+TC17 PASS 
+TC13 PASS 
+TC14 PASS 
+TC15 PASS 
+TC10 PASS 
+TC16 PASS 
+SealGuard PASS 
+TC19 PASS 
+TC20 PASS 
+Complete PASS 

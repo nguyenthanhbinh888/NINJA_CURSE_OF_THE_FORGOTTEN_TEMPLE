@@ -1,0 +1,3252 @@
+fileFormatVersion: 2
+guid: 24eade718187e6348bd177ff2f6da9a2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 48719673983585862
+    second: TilesetWorldMap_0
+  - first:
+      213: 1720648964962102523
+    second: TilesetWorldMap_1
+  - first:
+      213: 2397008888246803273
+    second: TilesetWorldMap_2
+  - first:
+      213: 3723846713603395564
+    second: TilesetWorldMap_3
+  - first:
+      213: -3786845266389203076
+    second: TilesetWorldMap_4
+  - first:
+      213: 8465665227070535606
+    second: TilesetWorldMap_5
+  - first:
+      213: 6326972507233032857
+    second: TilesetWorldMap_6
+  - first:
+      213: -680790004177924079
+    second: TilesetWorldMap_7
+  - first:
+      213: 4689013390346654366
+    second: TilesetWorldMap_8
+  - first:
+      213: 2379534495272918345
+    second: TilesetWorldMap_9
+  - first:
+      213: 1849692789666343627
+    second: TilesetWorldMap_10
+  - first:
+      213: 5733132380954615296
+    second: TilesetWorldMap_11
+  - first:
+      213: 7382172679146675620
+    second: TilesetWorldMap_12
+  - first:
+      213: 7204747892623772948
+    second: TilesetWorldMap_13
+  - first:
+      213: 4442604955716274404
+    second: TilesetWorldMap_14
+  - first:
+      213: 1839093373260474253
+    second: TilesetWorldMap_15
+  - first:
+      213: 8530111009631034472
+    second: TilesetWorldMap_16
+  - first:
+      213: 3177823834767502225
+    second: TilesetWorldMap_17
+  - first:
+      213: -7731085958981040159
+    second: TilesetWorldMap_18
+  - first:
+      213: -3010957874291969428
+    second: TilesetWorldMap_19
+  - first:
+      213: -3398393624332529959
+    second: TilesetWorldMap_20
+  - first:
+      213: 1119028521894831015
+    second: TilesetWorldMap_21
+  - first:
+      213: -7909326216540258628
+    second: TilesetWorldMap_22
+  - first:
+      213: 1614219397496942889
+    second: TilesetWorldMap_23
+  - first:
+      213: -5171647696290488753
+    second: TilesetWorldMap_24
+  - first:
+      213: 8536360224822871298
+    second: TilesetWorldMap_25
+  - first:
+      213: 2705483227238683667
+    second: TilesetWorldMap_26
+  - first:
+      213: 5072660936386458767
+    second: TilesetWorldMap_27
+  - first:
+      213: 6225488113961481014
+    second: TilesetWorldMap_28
+  - first:
+      213: 3017363714696582590
+    second: TilesetWorldMap_29
+  - first:
+      213: -5573402632600078049
+    second: TilesetWorldMap_30
+  - first:
+      213: -3145176627959100325
+    second: TilesetWorldMap_31
+  - first:
+      213: 6010936617996446102
+    second: TilesetWorldMap_32
+  - first:
+      213: 8010987227977927487
+    second: TilesetWorldMap_33
+  - first:
+      213: 4748057875408808254
+    second: TilesetWorldMap_34
+  - first:
+      213: 4857897805821540447
+    second: TilesetWorldMap_35
+  - first:
+      213: -2508697925403282862
+    second: TilesetWorldMap_36
+  - first:
+      213: 4611824858439358201
+    second: TilesetWorldMap_37
+  - first:
+      213: 7575191238213848345
+    second: TilesetWorldMap_38
+  - first:
+      213: -7073422344787471884
+    second: TilesetWorldMap_39
+  - first:
+      213: 2859423108563109327
+    second: TilesetWorldMap_40
+  - first:
+      213: -3512409367891221200
+    second: TilesetWorldMap_41
+  - first:
+      213: 8480514938609812723
+    second: TilesetWorldMap_42
+  - first:
+      213: -422382624396680750
+    second: TilesetWorldMap_43
+  - first:
+      213: -1650197986091866333
+    second: TilesetWorldMap_44
+  - first:
+      213: -3510681442935315368
+    second: TilesetWorldMap_45
+  - first:
+      213: -4536053745960819297
+    second: TilesetWorldMap_46
+  - first:
+      213: -8180713458262702896
+    second: TilesetWorldMap_47
+  - first:
+      213: 658812407113843141
+    second: TilesetWorldMap_48
+  - first:
+      213: 3451611419119159438
+    second: TilesetWorldMap_49
+  - first:
+      213: 1382476734677958795
+    second: TilesetWorldMap_50
+  - first:
+      213: -5211203680834055963
+    second: TilesetWorldMap_51
+  - first:
+      213: 8329520840396573191
+    second: TilesetWorldMap_52
+  - first:
+      213: 6730751546407352735
+    second: TilesetWorldMap_53
+  - first:
+      213: -5076690260881766808
+    second: TilesetWorldMap_54
+  - first:
+      213: 836951647210657775
+    second: TilesetWorldMap_55
+  - first:
+      213: -8530469747611452300
+    second: TilesetWorldMap_56
+  - first:
+      213: 4050390057336897336
+    second: TilesetWorldMap_57
+  - first:
+      213: 5294568743030002390
+    second: TilesetWorldMap_58
+  - first:
+      213: -785824246923411267
+    second: TilesetWorldMap_59
+  - first:
+      213: -4571359968888105549
+    second: TilesetWorldMap_60
+  - first:
+      213: 7981383456275050648
+    second: TilesetWorldMap_61
+  - first:
+      213: -4464433178877232613
+    second: TilesetWorldMap_62
+  - first:
+      213: -4507111677061308631
+    second: TilesetWorldMap_63
+  - first:
+      213: 2448139302318078479
+    second: TilesetWorldMap_64
+  - first:
+      213: 7535032499362890340
+    second: TilesetWorldMap_65
+  - first:
+      213: 2632817050697074487
+    second: TilesetWorldMap_66
+  - first:
+      213: 3563748017330600913
+    second: TilesetWorldMap_67
+  - first:
+      213: -5721453046376240993
+    second: TilesetWorldMap_68
+  - first:
+      213: 5069747892563236153
+    second: TilesetWorldMap_69
+  - first:
+      213: -1242349462319948503
+    second: TilesetWorldMap_70
+  - first:
+      213: -1853270087250391221
+    second: TilesetWorldMap_71
+  - first:
+      213: -4361014381670236917
+    second: TilesetWorldMap_72
+  - first:
+      213: -6399117326676609497
+    second: TilesetWorldMap_73
+  - first:
+      213: -2051203788764100684
+    second: TilesetWorldMap_74
+  - first:
+      213: 1661466649161040730
+    second: TilesetWorldMap_75
+  - first:
+      213: -6714368263555741330
+    second: TilesetWorldMap_76
+  - first:
+      213: 699797618027969951
+    second: TilesetWorldMap_77
+  - first:
+      213: -2253511697495525711
+    second: TilesetWorldMap_78
+  - first:
+      213: 3177666683030548614
+    second: TilesetWorldMap_79
+  - first:
+      213: -3486206240906413810
+    second: TilesetWorldMap_80
+  - first:
+      213: 4321137799683606214
+    second: TilesetWorldMap_81
+  - first:
+      213: 7713329714738602504
+    second: TilesetWorldMap_82
+  - first:
+      213: 8684385914503455659
+    second: TilesetWorldMap_83
+  - first:
+      213: -3622536963301396113
+    second: TilesetWorldMap_84
+  - first:
+      213: 8726265450619766729
+    second: TilesetWorldMap_85
+  - first:
+      213: 1433041333982526431
+    second: TilesetWorldMap_86
+  - first:
+      213: -4919141723866292859
+    second: TilesetWorldMap_87
+  - first:
+      213: -1953275731776261569
+    second: TilesetWorldMap_88
+  - first:
+      213: -5438941151437518179
+    second: TilesetWorldMap_89
+  - first:
+      213: -1356464262907761001
+    second: TilesetWorldMap_90
+  - first:
+      213: -5124884429647419545
+    second: TilesetWorldMap_91
+  - first:
+      213: -7159792177418569478
+    second: TilesetWorldMap_92
+  - first:
+      213: -3038171390751149968
+    second: TilesetWorldMap_93
+  - first:
+      213: 4348374739094672939
+    second: TilesetWorldMap_94
+  - first:
+      213: 5453854270243990965
+    second: TilesetWorldMap_95
+  - first:
+      213: 6559374531697529536
+    second: TilesetWorldMap_96
+  - first:
+      213: -7316692388637638899
+    second: TilesetWorldMap_97
+  - first:
+      213: 2653926004787510214
+    second: TilesetWorldMap_98
+  - first:
+      213: 2200869612339545377
+    second: TilesetWorldMap_99
+  - first:
+      213: 5654637809052522809
+    second: TilesetWorldMap_100
+  - first:
+      213: -885409668932417078
+    second: TilesetWorldMap_101
+  - first:
+      213: 6450176084047940485
+    second: TilesetWorldMap_102
+  - first:
+      213: -5061149122340079489
+    second: TilesetWorldMap_103
+  - first:
+      213: -3083754833024547992
+    second: TilesetWorldMap_104
+  - first:
+      213: 3926945328176367996
+    second: TilesetWorldMap_105
+  - first:
+      213: -4191060913825707414
+    second: TilesetWorldMap_106
+  - first:
+      213: 857137104383898605
+    second: TilesetWorldMap_107
+  - first:
+      213: -9094747649950223805
+    second: TilesetWorldMap_108
+  - first:
+      213: 5586775279527608980
+    second: TilesetWorldMap_109
+  - first:
+      213: -6900873387085176065
+    second: TilesetWorldMap_110
+  - first:
+      213: 3120960877351954546
+    second: TilesetWorldMap_111
+  - first:
+      213: 585228204062900495
+    second: TilesetWorldMap_112
+  - first:
+      213: 6841622797418675241
+    second: TilesetWorldMap_113
+  - first:
+      213: 7843108987131495678
+    second: TilesetWorldMap_114
+  - first:
+      213: -3406086688303935460
+    second: TilesetWorldMap_115
+  - first:
+      213: -7092332880473400389
+    second: TilesetWorldMap_116
+  - first:
+      213: -604079267145690032
+    second: TilesetWorldMap_117
+  - first:
+      213: -5119282304595836533
+    second: TilesetWorldMap_118
+  - first:
+      213: -3999933630722248333
+    second: TilesetWorldMap_119
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TilesetWorldMap_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 319
+        width: 225
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e4d5d09461da000800000000000000
+      internalID: 48719673983585862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_1
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 323
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfca5b30e19f0e710800000000000000
+      internalID: 1720648964962102523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_2
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 345
+        width: 98
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b976b42e2e34120800000000000000
+      internalID: 2397008888246803273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_3
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 371
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cef06523bd2cda330800000000000000
+      internalID: 3723846713603395564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_4
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 370
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7780853b4c627bc0800000000000000
+      internalID: -3786845266389203076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_5
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 338
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b77ae6cba51c7570800000000000000
+      internalID: 8465665227070535606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_6
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 336
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a994d39fbedc750800000000000000
+      internalID: 6326972507233032857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_7
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 336
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110965229195d86f0800000000000000
+      internalID: -680790004177924079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_8
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 336
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9299a6c5d8b21140800000000000000
+      internalID: 4689013390346654366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_9
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 303
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94dd781240ec50120800000000000000
+      internalID: 2379534495272918345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_10
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 322
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcae9a7cacd6ba910800000000000000
+      internalID: 1849692789666343627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_11
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 321
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ed619668d209f40800000000000000
+      internalID: 5733132380954615296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_12
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 321
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad912370feb27660800000000000000
+      internalID: 7382172679146675620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_13
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 321
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d851439086cf360800000000000000
+      internalID: 7204747892623772948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_14
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 321
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8cbd65bad47ad30800000000000000
+      internalID: 4442604955716274404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_15
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 320
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8727f5dda5c58910800000000000000
+      internalID: 1839093373260474253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_16
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 321
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cd4bfc4ca016670800000000000000
+      internalID: 8530111009631034472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_17
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 322
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b261ed0f5e91c20800000000000000
+      internalID: 3177823834767502225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_18
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 323
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7cce6084aa5b490800000000000000
+      internalID: -7731085958981040159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 225
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62792d14cde636d0800000000000000
+      internalID: -3010957874291969428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_20
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 259
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de05be010b76d0d0800000000000000
+      internalID: -3398393624332529959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_21
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 255
+        width: 98
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a362150386978f00800000000000000
+      internalID: 1119028521894831015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_22
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 305
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbefe6226bd6c3290800000000000000
+      internalID: -7909326216540258628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_23
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 305
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921b9515dfbd66610800000000000000
+      internalID: 1614219397496942889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_24
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 287
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4e532f12dd9a38b0800000000000000
+      internalID: -5171647696290488753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_25
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 305
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205475b956e377670800000000000000
+      internalID: 8536360224822871298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_26
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 287
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314d65139aecb8520800000000000000
+      internalID: 2705483227238683667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_27
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 305
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84b05bde36b56640800000000000000
+      internalID: 5072660936386458767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_28
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 303
+        width: 31
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6333712a470656650800000000000000
+      internalID: 6225488113961481014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_29
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 289
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb594a4df44dfd920800000000000000
+      internalID: 3017363714696582590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_30
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 295
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1935a5b5db47a2b0800000000000000
+      internalID: -5573402632600078049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_31
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 290
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5c03ae45861a54d0800000000000000
+      internalID: -3145176627959100325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_32
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 273
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699e01bb1032b6350800000000000000
+      internalID: 6010936617996446102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_33
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 295
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3bc0d7907ebc2f60800000000000000
+      internalID: 8010987227977927487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_34
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 289
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39ecbc3b7d74e140800000000000000
+      internalID: 4748057875408808254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_35
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 275
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58742fe058ba6340800000000000000
+      internalID: 4857897805821540447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_36
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 274
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252f39b47805f2dd0800000000000000
+      internalID: -2508697925403282862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_37
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 257
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f61895364e700040800000000000000
+      internalID: 4611824858439358201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_38
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 263
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91d436bcb4c702960800000000000000
+      internalID: 7575191238213848345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_39
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 227
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1d1a0aad726dd90800000000000000
+      internalID: -7073422344787471884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 191
+        width: 113
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc58278da26bea720800000000000000
+      internalID: 2859423108563109327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_41
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 210
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035e6191a4a614fc0800000000000000
+      internalID: -3512409367891221200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_42
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 240
+        width: 66
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f44b3ca767d0b570800000000000000
+      internalID: 8480514938609812723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_43
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 241
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1e981bd35632af0800000000000000
+      internalID: -422382624396680750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_44
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 223
+        width: 66
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327ededbca15919e0800000000000000
+      internalID: -1650197986091866333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_45
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 246
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854e84af3dd874fc0800000000000000
+      internalID: -3510681442935315368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_46
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 243
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95eceda623bc01c0800000000000000
+      internalID: -4536053745960819297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_47
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 226
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d48ef6f374487e80800000000000000
+      internalID: -8180713458262702896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_48
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 239
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c104abc462942900800000000000000
+      internalID: 658812407113843141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_49
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 208
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88874b5c4696ef20800000000000000
+      internalID: 3451611419119159438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_50
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 175
+        width: 65
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b80c8b8f34b8f2310800000000000000
+      internalID: 1382476734677958795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_51
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 209
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e09da7ccd51ea7b0800000000000000
+      internalID: -5211203680834055963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_52
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 211
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a0d099217689370800000000000000
+      internalID: 8329520840396573191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_53
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 212
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f997503dede686d50800000000000000
+      internalID: 6730751546407352735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_54
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 210
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866057dea19fb89b0800000000000000
+      internalID: -5076690260881766808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_55
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 210
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe75b2ab6137d9b00800000000000000
+      internalID: 836951647210657775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_56
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 212
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c376ef5fead9980800000000000000
+      internalID: -8530469747611452300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_57
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 211
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ff6591c40e53830800000000000000
+      internalID: 4050390057336897336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_58
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 175
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2903f48361a7940800000000000000
+      internalID: 5294568743030002390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_59
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 175
+        width: 33
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0cd3ac2013815f0800000000000000
+      internalID: -785824246923411267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_60
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 194
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5dbf114544f80c0800000000000000
+      internalID: -4571359968888105549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_61
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 194
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890347f57f193ce60800000000000000
+      internalID: 7981383456275050648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_62
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 195
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1afd896da52b02c0800000000000000
+      internalID: -4464433178877232613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_63
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 195
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92fdeb53fc58371c0800000000000000
+      internalID: -4507111677061308631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_64
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 195
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a775389b989f120800000000000000
+      internalID: 2448139302318078479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_65
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 193
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4628c87c220d19860800000000000000
+      internalID: 7535032499362890340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_66
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 198
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73704698825a98420800000000000000
+      internalID: 2632817050697074487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_67
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 194
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db3ef1b0f9f47130800000000000000
+      internalID: 3563748017330600913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_68
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 128
+        width: 78
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98eaa394c05990b0800000000000000
+      internalID: -5721453046376240993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_69
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 144
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935540df8dc5b5640800000000000000
+      internalID: 5069747892563236153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_70
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 128
+        width: 78
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d958b0fb942cee0800000000000000
+      internalID: -1242349462319948503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_71
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 144
+        width: 66
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f4598bcacd746e0800000000000000
+      internalID: -1853270087250391221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_72
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 177
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0dfc2886809a73c0800000000000000
+      internalID: -4361014381670236917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_73
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 179
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726b46302b4c137a0800000000000000
+      internalID: -6399117326676609497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_74
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 177
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b7c7c89509a883e0800000000000000
+      internalID: -2051203788764100684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_75
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 179
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5307655d17be0710800000000000000
+      internalID: 1661466649161040730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_76
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 177
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e698a9773a5c1d2a0800000000000000
+      internalID: -6714368263555741330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_77
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 179
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9db835d93e26b900800000000000000
+      internalID: 699797618027969951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_78
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 179
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b6779dfc0be9b0e0800000000000000
+      internalID: -2253511697495525711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_79
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 127
+        width: 65
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68031a02307591c20800000000000000
+      internalID: 3177666683030548614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_80
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 162
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09f50505e18e9fc0800000000000000
+      internalID: -3486206240906413810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_81
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 162
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c687a73fe3c7fb30800000000000000
+      internalID: 4321137799683606214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_82
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 162
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802a57232804b0b60800000000000000
+      internalID: 7713329714738602504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_83
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 162
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba362663af2258870800000000000000
+      internalID: 8684385914503455659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_84
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 162
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61b2bc23d92abdc0800000000000000
+      internalID: -3622536963301396113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_85
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 162
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c784ff813ce91970800000000000000
+      internalID: 8726265450619766729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_86
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 31
+        width: 257
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbfa7c208f23e310800000000000000
+      internalID: 1433041333982526431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_87
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 146
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d95253aa2bbbbb0800000000000000
+      internalID: -4919141723866292859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_88
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 146
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32b513221294e4e0800000000000000
+      internalID: -1953275731776261569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_89
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 149
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a005ae6dff484b0800000000000000
+      internalID: -5438941151437518179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_90
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 146
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79eeed290fedc2de0800000000000000
+      internalID: -1356464262907761001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_91
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 132
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7676fe793c0c0e8b0800000000000000
+      internalID: -5124884429647419545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_92
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 131
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af87857e2fe43ac90800000000000000
+      internalID: -7159792177418569478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_93
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 131
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070f58f873f36d5d0800000000000000
+      internalID: -3038171390751149968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_94
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 129
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26150a59c7885c30800000000000000
+      internalID: 4348374739094672939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_95
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 112
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bde3a2209bffab40800000000000000
+      internalID: 5453854270243990965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_96
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 112
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2539e2264970b50800000000000000
+      internalID: 6559374531697529536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_97
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 115
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ff27cb903e57a90800000000000000
+      internalID: -7316692388637638899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_98
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 115
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cbf787e3a3a4d420800000000000000
+      internalID: 2653926004787510214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_99
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 114
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1254370704f0b8e10800000000000000
+      internalID: 2200869612339545377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_100
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 114
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9399116b02f497e40800000000000000
+      internalID: 5654637809052522809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_101
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 114
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac94692e89466b3f0800000000000000
+      internalID: -885409668932417078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_102
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 97
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bc56459f0a38950800000000000000
+      internalID: 6450176084047940485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_103
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 96
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f78b3a730bf23c9b0800000000000000
+      internalID: -5061149122340079489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_104
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 97
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8638d2b515d4435d0800000000000000
+      internalID: -3083754833024547992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_105
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 83
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79055a58ff4f7630800000000000000
+      internalID: 3926945328176367996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_106
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 83
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6a0567dd4c56d5c0800000000000000
+      internalID: -4191060913825707414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_107
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 83
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3fb96b7a925eb00800000000000000
+      internalID: 857137104383898605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_108
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 83
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342f5eac237f8c180800000000000000
+      internalID: -9094747649950223805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_109
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 83
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4924d284486388d40800000000000000
+      internalID: 5586775279527608980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_110
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 83
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff267d2873c2b30a0800000000000000
+      internalID: -6900873387085176065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_111
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 83
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2786474e161ef4b20800000000000000
+      internalID: 3120960877351954546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_112
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 63
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0185bf63f52f1800800000000000000
+      internalID: 585228204062900495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_113
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 64
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92cba5f8fa352fe50800000000000000
+      internalID: 6841622797418675241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_114
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 63
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef485a8b11258dc60800000000000000
+      internalID: 7843108987131495678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_115
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 15
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10157504362bb0d0800000000000000
+      internalID: -3406086688303935460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_116
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 20
+        width: 34
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbb5f8e62d8f29d90800000000000000
+      internalID: -7092332880473400389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_117
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 49
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0545a996b11ed97f0800000000000000
+      internalID: -604079267145690032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_118
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 33
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b814f99fdd7a4f8b0800000000000000
+      internalID: -5119282304595836533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TilesetWorldMap_119
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 17
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37179af2e816d78c0800000000000000
+      internalID: -3999933630722248333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TilesetWorldMap_0: 48719673983585862
+      TilesetWorldMap_1: 1720648964962102523
+      TilesetWorldMap_10: 1849692789666343627
+      TilesetWorldMap_100: 5654637809052522809
+      TilesetWorldMap_101: -885409668932417078
+      TilesetWorldMap_102: 6450176084047940485
+      TilesetWorldMap_103: -5061149122340079489
+      TilesetWorldMap_104: -3083754833024547992
+      TilesetWorldMap_105: 3926945328176367996
+      TilesetWorldMap_106: -4191060913825707414
+      TilesetWorldMap_107: 857137104383898605
+      TilesetWorldMap_108: -9094747649950223805
+      TilesetWorldMap_109: 5586775279527608980
+      TilesetWorldMap_11: 5733132380954615296
+      TilesetWorldMap_110: -6900873387085176065
+      TilesetWorldMap_111: 3120960877351954546
+      TilesetWorldMap_112: 585228204062900495
+      TilesetWorldMap_113: 6841622797418675241
+      TilesetWorldMap_114: 7843108987131495678
+      TilesetWorldMap_115: -3406086688303935460
+      TilesetWorldMap_116: -7092332880473400389
+      TilesetWorldMap_117: -604079267145690032
+      TilesetWorldMap_118: -5119282304595836533
+      TilesetWorldMap_119: -3999933630722248333
+      TilesetWorldMap_12: 7382172679146675620
+      TilesetWorldMap_13: 7204747892623772948
+      TilesetWorldMap_14: 4442604955716274404
+      TilesetWorldMap_15: 1839093373260474253
+      TilesetWorldMap_16: 8530111009631034472
+      TilesetWorldMap_17: 3177823834767502225
+      TilesetWorldMap_18: -7731085958981040159
+      TilesetWorldMap_19: -3010957874291969428
+      TilesetWorldMap_2: 2397008888246803273
+      TilesetWorldMap_20: -3398393624332529959
+      TilesetWorldMap_21: 1119028521894831015
+      TilesetWorldMap_22: -7909326216540258628
+      TilesetWorldMap_23: 1614219397496942889
+      TilesetWorldMap_24: -5171647696290488753
+      TilesetWorldMap_25: 8536360224822871298
+      TilesetWorldMap_26: 2705483227238683667
+      TilesetWorldMap_27: 5072660936386458767
+      TilesetWorldMap_28: 6225488113961481014
+      TilesetWorldMap_29: 3017363714696582590
+      TilesetWorldMap_3: 3723846713603395564
+      TilesetWorldMap_30: -5573402632600078049
+      TilesetWorldMap_31: -3145176627959100325
+      TilesetWorldMap_32: 6010936617996446102
+      TilesetWorldMap_33: 8010987227977927487
+      TilesetWorldMap_34: 4748057875408808254
+      TilesetWorldMap_35: 4857897805821540447
+      TilesetWorldMap_36: -2508697925403282862
+      TilesetWorldMap_37: 4611824858439358201
+      TilesetWorldMap_38: 7575191238213848345
+      TilesetWorldMap_39: -7073422344787471884
+      TilesetWorldMap_4: -3786845266389203076
+      TilesetWorldMap_40: 2859423108563109327
+      TilesetWorldMap_41: -3512409367891221200
+      TilesetWorldMap_42: 8480514938609812723
+      TilesetWorldMap_43: -422382624396680750
+      TilesetWorldMap_44: -1650197986091866333
+      TilesetWorldMap_45: -3510681442935315368
+      TilesetWorldMap_46: -4536053745960819297
+      TilesetWorldMap_47: -8180713458262702896
+      TilesetWorldMap_48: 658812407113843141
+      TilesetWorldMap_49: 3451611419119159438
+      TilesetWorldMap_5: 8465665227070535606
+      TilesetWorldMap_50: 1382476734677958795
+      TilesetWorldMap_51: -5211203680834055963
+      TilesetWorldMap_52: 8329520840396573191
+      TilesetWorldMap_53: 6730751546407352735
+      TilesetWorldMap_54: -5076690260881766808
+      TilesetWorldMap_55: 836951647210657775
+      TilesetWorldMap_56: -8530469747611452300
+      TilesetWorldMap_57: 4050390057336897336
+      TilesetWorldMap_58: 5294568743030002390
+      TilesetWorldMap_59: -785824246923411267
+      TilesetWorldMap_6: 6326972507233032857
+      TilesetWorldMap_60: -4571359968888105549
+      TilesetWorldMap_61: 7981383456275050648
+      TilesetWorldMap_62: -4464433178877232613
+      TilesetWorldMap_63: -4507111677061308631
+      TilesetWorldMap_64: 2448139302318078479
+      TilesetWorldMap_65: 7535032499362890340
+      TilesetWorldMap_66: 2632817050697074487
+      TilesetWorldMap_67: 3563748017330600913
+      TilesetWorldMap_68: -5721453046376240993
+      TilesetWorldMap_69: 5069747892563236153
+      TilesetWorldMap_7: -680790004177924079
+      TilesetWorldMap_70: -1242349462319948503
+      TilesetWorldMap_71: -1853270087250391221
+      TilesetWorldMap_72: -4361014381670236917
+      TilesetWorldMap_73: -6399117326676609497
+      TilesetWorldMap_74: -2051203788764100684
+      TilesetWorldMap_75: 1661466649161040730
+      TilesetWorldMap_76: -6714368263555741330
+      TilesetWorldMap_77: 699797618027969951
+      TilesetWorldMap_78: -2253511697495525711
+      TilesetWorldMap_79: 3177666683030548614
+      TilesetWorldMap_8: 4689013390346654366
+      TilesetWorldMap_80: -3486206240906413810
+      TilesetWorldMap_81: 4321137799683606214
+      TilesetWorldMap_82: 7713329714738602504
+      TilesetWorldMap_83: 8684385914503455659
+      TilesetWorldMap_84: -3622536963301396113
+      TilesetWorldMap_85: 8726265450619766729
+      TilesetWorldMap_86: 1433041333982526431
+      TilesetWorldMap_87: -4919141723866292859
+      TilesetWorldMap_88: -1953275731776261569
+      TilesetWorldMap_89: -5438941151437518179
+      TilesetWorldMap_9: 2379534495272918345
+      TilesetWorldMap_90: -1356464262907761001
+      TilesetWorldMap_91: -5124884429647419545
+      TilesetWorldMap_92: -7159792177418569478
+      TilesetWorldMap_93: -3038171390751149968
+      TilesetWorldMap_94: 4348374739094672939
+      TilesetWorldMap_95: 5453854270243990965
+      TilesetWorldMap_96: 6559374531697529536
+      TilesetWorldMap_97: -7316692388637638899
+      TilesetWorldMap_98: 2653926004787510214
+      TilesetWorldMap_99: 2200869612339545377
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
